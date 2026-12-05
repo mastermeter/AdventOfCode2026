@@ -29,9 +29,6 @@ def remove_last_digit(x:int):
         x2 = "".join(x1)
         return int(x2)
 
-def mult8(x:int):
-    return x*8
-
 numbers = set()
 
 for i in range(1,1000):
